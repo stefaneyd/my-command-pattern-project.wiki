@@ -25,7 +25,7 @@ You may have heard this command pattern referred to as Action pattern or Transac
 
 <img src="http://s14.postimg.org/rwubiqpxd/command_pattern2.png" width="500px" />
 
-= Related Patterns =
+# Related Patterns 
   * Factory Pattern
     * Factories are often useful to construct command objects
   * Null Object
