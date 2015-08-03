@@ -13,7 +13,7 @@ This very simple little pattern can be used in everything from websites implemen
 
 The intent of this pattern is really simple, we want to represent a piece of business logic or just a piece of logic in general, some action, as an object that implements an interface.
 
-*Also Knows As*
+**Also Knows As**
   * Action, Transaction
 You may have heard this command pattern referred to as Action pattern or Transactions those are also very common names for these things.
 
