@@ -1,8 +1,8 @@
-= Command Pattern =
+# Command Pattern 
 
 This very simple little pattern can be used in everything from websites implementing complicated features like undo, to implementing very simple features like command line parsing in a console application.
 
-= Intent and Applicability =
+# Intent and Applicability 
   * Represent an action as an object
 
   * Decouple clients that execute the command from the details and dependencies of the command logic
