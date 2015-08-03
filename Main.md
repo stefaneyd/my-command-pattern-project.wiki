@@ -124,7 +124,7 @@ And Undo functionality in a website, this is another great example of where in a
 
 If a command has all of the information that it needs to perform some action, it can record everything that it needs to know while it is performing the action in order to be able to reverse that action.
 
-= Structure and Consequences =
+# Structure and Consequences 
 
 <img src="http://s11.postimg.org/wceavt58j/command_pattern.png" />
 
