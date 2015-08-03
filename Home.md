@@ -17,7 +17,7 @@ The intent of this pattern is really simple, we want to represent a piece of bus
   * Action, Transaction
 You may have heard this command pattern referred to as Action pattern or Transactions those are also very common names for these things.
 
-*Consequences*
+**Consequences**
   * commands must be completely self contained
     * The client doesn't pass in any arguments
   * Easy to add new commands
